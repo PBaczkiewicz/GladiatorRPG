@@ -84,6 +84,7 @@ namespace GladiatorRPG
 
         void ShowExpeditions()
         {
+            HideExpeditions();
             Label label;
             Button button;
             Stack<Label> labels = new Stack<Label>();
@@ -114,6 +115,15 @@ namespace GladiatorRPG
 
             }
 
+        }
+
+        void HideExpeditions()
+        {
+            granaryInfo.IsVisible = false; granaryTime.IsVisible = false; granaryButton.IsVisible = false;
+            forestInfo.IsVisible = false; forestTime.IsVisible = false; forestButton.IsVisible = false;
+            mountainsInfo.IsVisible = false; mountainsTime.IsVisible = false; mountainsButton.IsVisible = false;
+            banditCampInfo.IsVisible = false; banditCampTime.IsVisible = false; banditCampButton.IsVisible = false;
+            desertInfo.IsVisible=false; desertTime.IsVisible=false; desertButton.IsVisible=false;
         }
 
         #region Expeditions
@@ -246,34 +256,34 @@ namespace GladiatorRPG
                     return;
 
                 case "enemyNameRat"://1 exp
-                    enemy = EnemyGeneration(name, source, lv, items, 40, 35, 35, 45, 35, 25, 20, 15); //~250%
+                    enemy = EnemyGeneration(name, source, lv, items, 40, 60, 40, 60, 40, 40, 40, 40); //~300%
                     break;//                                         str per dex agi vit end cha int
                 case "enemyNameSpider"://1 exp
-                    enemy = EnemyGeneration(name, source, lv, items, 50, 45, 40, 50, 45, 25, 20, 15); //~290%
+                    enemy = EnemyGeneration(name, source, lv, items, 50, 45, 60, 50, 45, 40, 40, 40); //~310%
                     break;//                                         str per dex agi vit end cha int
                 case "enemyNameHungrySlave"://1 exp
-                    enemy = EnemyGeneration(name, source, lv, items, 50, 45, 45, 35, 50, 45, 40, 30); //~340%
+                    enemy = EnemyGeneration(name, source, lv, items, 50, 45, 45, 35, 50, 45, 40, 60); //~360%
                     break;//                                         str per dex agi vit end cha int
                 case "enemyNameLynx": //2 exp
-                    enemy = EnemyGeneration(name, source, lv, items, 35, 65, 45, 70, 60, 25, 35, 20); //~355%
+                    enemy = EnemyGeneration(name, source, lv, items, 45, 65, 50, 80, 60, 40, 40, 40); //~370%
                     break;//                                         str per dex agi vit end cha int
                 case "enemyNameWolf"://2 exp
-                    enemy = EnemyGeneration(name, source, lv, items, 40, 70, 60, 80, 45, 50, 35, 20); //~400%
+                    enemy = EnemyGeneration(name, source, lv, items, 40, 90, 60, 70, 55, 50, 40, 80); //~400%
                     break;//                                         str per dex agi vit end cha int
                 case "enemyNameBoar"://2 exp
-                    enemy = EnemyGeneration(name, source, lv, items, 90, 45, 45, 50, 75, 65, 30, 25); //~425%
+                    enemy = EnemyGeneration(name, source, lv, items, 90, 60, 45, 50, 95, 65, 40, 40); //~445%
                     break;//                                         str per dex agi vit end cha int
                 case "enemyNameBear"://3 exp
-                    enemy = EnemyGeneration(name, source, lv, items, 90, 60, 50, 20, 110, 50, 15, 15); //~410%
+                    enemy = EnemyGeneration(name, source, lv, items, 90, 60, 50, 40, 110, 80, 40, 40); //~410%
                     break;//                                         str per dex agi  vit end cha int
                 case "enemyNameBandit"://3, 4 exp
                     enemy = EnemyGeneration(name, source, lv, items, 70, 80, 75, 60, 70, 40, 60, 45); //~500%
                     break;//                                         str per dex agi vit end cha int
                 case "enemyNameBattleDog"://4 exp
-                    enemy = EnemyGeneration(name, source, lv, items, 55, 125, 85, 115, 60, 35, 55, 15); //~545%
+                    enemy = EnemyGeneration(name, source, lv, items, 55, 125, 85, 115, 60, 40, 55, 20); //~545%
                     break;//                                         str per  dex agi  vit end cha int
                 case "enemyNameBanditCaptain"://4 exp
-                    enemy = EnemyGeneration(name, source, lv, items, 70, 100, 80, 70, 90, 60, 100, 70); //~640%
+                    enemy = EnemyGeneration(name, source, lv, items, 70, 100, 80, 70, 90, 60, 100, 90); //~640%
                     break;//                                         str per  dex agi vit end cha int
                 case "enemyNameScorpion"://5 exp
                     enemy = EnemyGeneration(name, source, lv, items, 55, 105, 85, 100, 75, 130, 110, 55); //~715%
@@ -321,7 +331,7 @@ namespace GladiatorRPG
             else if (player.level < 5)
             {
                 enemylvl = random.Next(player.level - 1, player.level + 1);
-                if(player.winStreak>10) enemylvl = random.Next(player.level, player.level + 2);
+                if(player.winStreak>2) enemylvl = random.Next(player.level, player.level + 2);
             }
             else
             {
@@ -362,7 +372,7 @@ namespace GladiatorRPG
             if (player.level < 10)
             {
                 enemylvl = random.Next(player.level - 1, player.level + 1);
-                if (player.winStreak > 10) enemylvl = random.Next(player.level, player.level + 2);
+                if (player.winStreak > 2) enemylvl = random.Next(player.level, player.level + 2);
             }
             else enemylvl = 10;
             GenerateEnemy(enemyName, enemySource, enemylvl);

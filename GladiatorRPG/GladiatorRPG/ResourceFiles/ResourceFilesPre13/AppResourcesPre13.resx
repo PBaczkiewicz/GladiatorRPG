@@ -3522,6 +3522,9 @@ ravgamesstudio@gmail.com</value>
   <data name="randomEventIcon" xml:space="preserve">
     <value>?</value>
   </data>
+  <data name="recieveText" xml:space="preserve">
+    <value>Recieve</value>
+  </data>
   <data name="ringAmethystRing" xml:space="preserve">
     <value>Amethyst ring</value>
   </data>
@@ -3613,13 +3616,15 @@ ravgamesstudio@gmail.com</value>
     <value>Decreases enemy's chance to critical hit, increases your HP regeneration by 1 for every point</value>
   </data>
   <data name="statIntInfo" xml:space="preserve">
-    <value>Decreases enemy's chance to multi-hit</value>
+    <value>Decreases enemy's chance to multi-hit.
+Every 4 points increases critical damage by 1%.</value>
   </data>
   <data name="statPerInfo" xml:space="preserve">
     <value>Increases chance to hit </value>
   </data>
   <data name="statStrInfo" xml:space="preserve">
-    <value>Every 10 points increases damage min by 1, every 5 points increases critical damage by 1% and max damage by 1.
+    <value>Every 5 points increases maximum damage by 1.
+Every 10 points increases minimum damage by 1.
 Increases damage dealt to armor (strength/enemylevel*3)</value>
   </data>
   <data name="statVitInfo" xml:space="preserve">
@@ -3672,7 +3677,7 @@ Bonus stats are just added to your base stats, they are counting only in fights.
   <data name="tipCriticalHitChance" xml:space="preserve">
     <value>Critical hit chance
 
-Critical hit chance is calculated from attacker dexterity and defendant endurance with his level. Critical hit is rolled after hitting an enemy so missed attack can't change to critical hit. If hit it deals more damage based on attacker strength/5 + base 50%.</value>
+Critical hit chance is calculated from attacker dexterity and defendant endurance with his level. Critical hit is rolled after hitting an enemy so missed attack can't change to critical hit. If hit it deals more damage based on attacker intelligence/4+ level + base 50%.</value>
   </data>
   <data name="tipDamage" xml:space="preserve">
     <value>Damage

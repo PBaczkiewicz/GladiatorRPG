@@ -115,7 +115,7 @@ namespace GladiatorRPG
             if (enemyHitChance < 10) enemyHitChance = 10; else if (enemyHitChance > 95) enemyHitChance = 95;
 
             //playerCritChance = (((float)player.dexterity / (((float)player.dexterity + (float)enemy.endurance + enemylvlDiff) * critAndmultiModifier)) * 100);
-            enemyCritEvade = 1 - (((float)enemy.endurance * 15 / (float)player.level) / 100);
+            enemyCritEvade = 1 - (((float)enemy.endurance * 12 / (float)player.level) / 100);
             if (enemyCritEvade > 1) enemyCritEvade = 1; else if (enemyCritEvade < 0) enemyCritEvade = 0;
             playerCritChance = ((float)player.dexterity * 15) / ((float)enemy.level) * enemyCritEvade;
             if (playerCritChance > 50) playerCritChance = (playerCritChance - 50) / 2 + 50;
@@ -123,6 +123,7 @@ namespace GladiatorRPG
             if (playerCritChance > 75) playerCritChance = (playerCritChance - 75) / 8 + 75;
             if (playerCritChance > 90) playerCritChance = 90;
             if (playerCritChance < 0) playerCritChance = 0;
+            //Same for enemy chance to crit!
 
             //enemyCritChance = (((float)enemy.dexterity / (((float)enemy.dexterity + (float)player.endurance + lvlDiff) * critAndmultiModifier)) * 100);
             playerCritEvade = 1 - (((float)player.endurance * 12 / (float)enemy.level) / 100);
@@ -155,7 +156,7 @@ namespace GladiatorRPG
             if (enemyMultiHitChance > 90) enemyMultiHitChance = 90;
             else if (enemyMultiHitChance < 0) enemyMultiHitChance = 0;
 
-            enemy.critDamage = 50 + (int)Math.Floor((enemy.strength / 5f));
+            enemy.critDamage = 50 + (int)Math.Floor(((float)enemy.intelligence / 4f)+(float)enemy.level);
 
             playerArmorDamage = (float)player.strength / (float)(enemy.level * 3);
             playerArmorDamageLabel.Text = localizedStrings["armorDamageText"] + "x" + playerArmorDamage.ToString("0.00");
@@ -266,7 +267,7 @@ namespace GladiatorRPG
                         crit = false;
                         enemyCrits = Roll(enemyCritChance);
                         damage = DamageRoll(enemy);
-                        if (enemyCrits) { damage = (int)Math.Floor(damage * (1f + ((float)enemy.critDamage / 100))); crit = true; }
+                        if (enemyCrits) { damage = (int)Math.Floor(damage * (1f + ((float)enemy.critDamage/ 100))); crit = true; }
                         if (playerArmor > 0) { damageDealt = DamageReduction(damage, playerArmor, enemy.level); armorDestroyed = (int)Math.Floor((float)DamagePrevented(damage, playerArmor, enemy.level) * enemyArmorDamage); }
                         else { damageDealt = damage; armorDestroyed = 0; }
                         player.CurrentHealth -= damageDealt;

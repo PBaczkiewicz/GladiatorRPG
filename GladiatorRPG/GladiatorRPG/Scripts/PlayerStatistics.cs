@@ -186,6 +186,12 @@ namespace GladiatorRPG
             damage.Text = player.minDamage.ToString() + " - " + player.maxDamage.ToString();
         }
 
+        void UpdateSubStats()
+        {
+            player.critDamage = 50 + (int)Math.Floor(((float)player.intelligence / 4f) + (float)player.level);//intelligence
+            player.regenerationHP = 1 + player.endurance; //endurance
+            //player.trainingCostReduction = (((float)player.baseCharisma/((float)player.baseCharisma*2)));
+        }
 
         //Przetwarzanie dodatkowych statystyk z ekwipunku założonego
         public void ProcessEquippedItems()
@@ -319,6 +325,8 @@ namespace GladiatorRPG
             UpdateStatsCounter();
 
             UpdateDamage();
+
+            UpdateSubStats();
         }
         #endregion
     }

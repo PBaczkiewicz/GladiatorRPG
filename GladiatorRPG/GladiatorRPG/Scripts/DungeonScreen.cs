@@ -49,9 +49,17 @@ namespace GladiatorRPG
 
             }
         }
-
+        void HideDungeons()
+        {
+            granaryDungeonInfo.IsVisible = false; granaryDungeonDifficulty.IsVisible = false; granaryDungeonButton.IsVisible = false;
+            forestDungeonInfo.IsVisible = false; forestDungeonDifficulty.IsVisible = false; forestDungeonButton.IsVisible = false;
+            mountainsDungeonInfo.IsVisible = false; mountainsDungeonDifficulty.IsVisible = false; mountainsDungeonButton.IsVisible = false;
+            banditCampDungeonInfo.IsVisible = false; banditCampDungeonDifficulty.IsVisible = false; banditCampDungeonButton.IsVisible = false;
+            desertDungeonInfo.IsVisible = false; desertDungeonDifficulty.IsVisible = false; desertDungeonButton.IsVisible = false;
+        }
         public void ShowDungeons()
         {
+            HideDungeons();
             Label label;
             Button button;
             List<Button> dungeonButtons = new List<Button>();

@@ -95,9 +95,9 @@
                             </Grid.ColumnDefinitions>
 
                             <ImageButton   x:Name="playerAvatar" Clicked="playerAvatar_Clicked" BackgroundColor="transparent" Grid.Row="0" Grid.Column="1" Grid.RowSpan="5" Scale="0.95" />
-                            <Label x:Name="name" Text="name" FontAttributes="Bold" Grid.Row="0" Grid.Column="0" TextColor="White"/>
-                            <Label x:Name="level" Text="-" Grid.Row="1" Grid.Column="0"/>
-                            <Label HorizontalOptions="Center" FontSize="10" x:Name="experience" Text="0/100" Grid.Row="3" TranslationY="-8" FontAttributes="Bold"/>
+                            <Label x:Name="name" Text="" FontAttributes="Bold" Grid.Row="0" Grid.Column="0" TextColor="White"/>
+                            <Label x:Name="level" Text="" Grid.Row="1" Grid.Column="0"/>
+                            <Label HorizontalOptions="Center" FontSize="10" x:Name="experience" Text="" Grid.Row="3" TranslationY="-8" FontAttributes="Bold"/>
                             <ProgressBar  Grid.Column="0" Grid.Row="3" x:Name="levelProgress" ProgressColor="Yellow" Progress="0.1"/>
 
                         </Grid>
@@ -123,32 +123,32 @@
                             </Grid.ColumnDefinitions>
                             <Button x:Name="SubstatsButton"  Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="0" Grid.RowSpan="8" Clicked="Stats_Clicked" Background="transparent"/>
 
-                            <Label FontAttributes="Bold" FontSize="10" x:Name="fame" Text="Sława : 0" Grid.Column="3" Grid.Row="0" HorizontalOptions="Center" TranslationY="-10"/>
-                            <Label FontAttributes="Bold" FontSize="10" x:Name="gold" TextColor="Gold" Text="Złoto : 0" Grid.Column="3" Grid.Row="1" HorizontalOptions="Center" TranslationY="-10"/>
+                            <Label FontAttributes="Bold" FontSize="10" x:Name="fame" Text="" Grid.Column="3" Grid.Row="0" HorizontalOptions="Center" TranslationY="-10"/>
+                            <Label FontAttributes="Bold" FontSize="10" x:Name="gold" TextColor="Gold" Text="" Grid.Column="3" Grid.Row="1" HorizontalOptions="Center" TranslationY="-10"/>
 
-                            <Label  FontAttributes="Bold" FontSize="10" x:Name="dmgLabel" Text="Obrażenia" Grid.Column="3" Grid.Row="2" HorizontalOptions="Center"/>
-                            <Label  FontAttributes="Bold" FontSize="10" x:Name="damage" Text="1-1" Grid.Column="3" Grid.Row="3" HorizontalOptions="Center" VerticalOptions="Start"/>
-                            <Label  FontAttributes="Bold" FontSize="10" x:Name="hpLabel" Text="Zdrowie" Grid.Column="3" Grid.Row="4" HorizontalOptions="Center" HorizontalTextAlignment="End"/>
+                            <Label  FontAttributes="Bold" FontSize="10" x:Name="dmgLabel" Text="" Grid.Column="3" Grid.Row="2" HorizontalOptions="Center"/>
+                            <Label  FontAttributes="Bold" FontSize="10" x:Name="damage" Text="" Grid.Column="3" Grid.Row="3" HorizontalOptions="Center" VerticalOptions="Start"/>
+                            <Label  FontAttributes="Bold" FontSize="10" x:Name="hpLabel" Text="" Grid.Column="3" Grid.Row="4" HorizontalOptions="Center" HorizontalTextAlignment="End"/>
                             <ProgressBar  x:Name="lifeBar" Progress="1" ProgressColor="DarkRed" Grid.Column="3" Grid.Row="5" ScaleY="2.5" />
-                            <Label  FontAttributes="Bold" FontSize="10" x:Name="lifeCounter" Text="100/100" Grid.Column="3" Grid.Row="5" HorizontalOptions="Center" VerticalTextAlignment="Center" TextColor="White"/>
-                            <Label  FontAttributes="Bold" FontSize="10" x:Name="armorCounter" Text="Pancerz : 0" Grid.Column="3" Grid.Row="6" HorizontalOptions="Center"/>
+                            <Label  FontAttributes="Bold" FontSize="10" x:Name="lifeCounter" Text="" Grid.Column="3" Grid.Row="5" HorizontalOptions="Center" VerticalTextAlignment="Center" TextColor="White"/>
+                            <Label  FontAttributes="Bold" FontSize="10" x:Name="armorCounter" Text="" Grid.Column="3" Grid.Row="6" HorizontalOptions="Center"/>
 
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="strLabel" Text="Siła" Grid.Column="0" Grid.Row="0" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="str" Text="1" Grid.Column="1" Grid.Row="0" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="perLabel"  Text="Władanie bronią" Grid.Column="0" Grid.Row="1" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="per" Text="1" Grid.Column="1" Grid.Row="1" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="dexLabel" Text="Zręczność" Grid.Column="0" Grid.Row="2" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="dex" Text="1" Grid.Column="1" Grid.Row="2" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="agiLabel"  Text="Zwinność" Grid.Column="0" Grid.Row="3"/>
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="agi" Text="1" Grid.Column="1" Grid.Row="3"/>
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="vitLabel" Text="Witalność" Grid.Column="0" Grid.Row="4" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="vit" Text="1" Grid.Column="1" Grid.Row="4" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="endLabel" Text="Wytrzymałość" Grid.Column="0" Grid.Row="5" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="end" Text="1" Grid.Column="1" Grid.Row="5" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="chaLabel" Text="Charyzma" Grid.Column="0" Grid.Row="6" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="cha" Text="1" Grid.Column="1" Grid.Row="6" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="intLabel" Text="Inteligencja" Grid.Column="0" Grid.Row="7" />
-                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="wis" Text="1" Grid.Column="1" Grid.Row="7" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="strLabel" Text="" Grid.Column="0" Grid.Row="0" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="str" Text="" Grid.Column="1" Grid.Row="0" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="perLabel"  Text="" Grid.Column="0" Grid.Row="1" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="per" Text="" Grid.Column="1" Grid.Row="1" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="dexLabel" Text="" Grid.Column="0" Grid.Row="2" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="dex" Text="" Grid.Column="1" Grid.Row="2" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="agiLabel"  Text="" Grid.Column="0" Grid.Row="3"/>
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="agi" Text="" Grid.Column="1" Grid.Row="3"/>
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="vitLabel" Text="" Grid.Column="0" Grid.Row="4" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="vit" Text="" Grid.Column="1" Grid.Row="4" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="endLabel" Text="" Grid.Column="0" Grid.Row="5" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="end" Text="" Grid.Column="1" Grid.Row="5" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="chaLabel" Text="" Grid.Column="0" Grid.Row="6" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="cha" Text="" Grid.Column="1" Grid.Row="6" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="intLabel" Text="" Grid.Column="0" Grid.Row="7" />
+                            <Label BackgroundColor="Black" FontAttributes="Bold" FontSize="12" x:Name="wis" Text="" Grid.Column="1" Grid.Row="7" />
 
 
                         </Grid>
@@ -166,36 +166,36 @@
                                 <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
-                            <Button AutomationId="equippedHelmet" x:Name="helmet" BackgroundColor="Transparent" Clicked="equipped_Clicked"  Text="&#x0a;&#x0a;&#x0a;&#x0a;&#x0a;&#x0a;&#x0a;"  Grid.Column="1" Grid.Row="0" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6" />
+                            <Button AutomationId="equippedHelmet" x:Name="helmet" BackgroundColor="Transparent" Clicked="equipped_Clicked"  Text=""  Grid.Column="1" Grid.Row="0" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6" />
                             <Image x:Name="helmetImage" Source="" Grid.Column="1" Grid.Row="0" Aspect="AspectFit" />
                             <Image x:Name="helmetBorder" Source="" Grid.Column="1" Grid.Row="0" Aspect="AspectFit" />
-                            <Button AutomationId="equippedTorso" x:Name="torso" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="Torso" Grid.Column="1" Grid.Row="1" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
+                            <Button AutomationId="equippedTorso" x:Name="torso" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="" Grid.Column="1" Grid.Row="1" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
                             <Image x:Name="torsoImage" Source="" Grid.Column="1" Grid.Row="1" Aspect="AspectFit" />
                             <Image x:Name="torsoBorder" Source="" Grid.Column="1" Grid.Row="1" Aspect="AspectFit" />
-                            <Button AutomationId="equippedWeapon" x:Name="weapon" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="Weapon" Grid.Column="0" Grid.Row="1" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
+                            <Button AutomationId="equippedWeapon" x:Name="weapon" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="" Grid.Column="0" Grid.Row="1" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
                             <Image x:Name="weaponImage" Source="" Grid.Column="0" Grid.Row="1" Aspect="AspectFit" />
                             <Image x:Name="weaponBorder" Source="" Grid.Column="0" Grid.Row="1" Aspect="AspectFit" />
-                            <Button AutomationId="equippedGloves" x:Name="gloves" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="Gloves" Grid.Column="0" Grid.Row="2" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
+                            <Button AutomationId="equippedGloves" x:Name="gloves" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="" Grid.Column="0" Grid.Row="2" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
                             <Image x:Name="glovesImage" Source="" Grid.Column="0" Grid.Row="2" Aspect="AspectFit" />
                             <Image x:Name="glovesBorder" Source="" Grid.Column="0" Grid.Row="2" Aspect="AspectFit" />
-                            <Button AutomationId="equippedBoots" x:Name="boots" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="Boots" Grid.Column="1" Grid.Row="2" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
+                            <Button AutomationId="equippedBoots" x:Name="boots" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="" Grid.Column="1" Grid.Row="2" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
                             <Image x:Name="bootsImage" Source="" Grid.Column="1" Grid.Row="2" Aspect="AspectFit" />
                             <Image x:Name="bootsBorder" Source="" Grid.Column="1" Grid.Row="2" Aspect="AspectFit" />
-                            <Button AutomationId="equippedShield" x:Name="shield" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="Shield" Grid.Column="2" Grid.Row="1" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
+                            <Button AutomationId="equippedShield" x:Name="shield" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="" Grid.Column="2" Grid.Row="1" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
                             <Image x:Name="shieldImage" Source="" Grid.Column="2" Grid.Row="1" Aspect="AspectFit" />
                             <Image x:Name="shieldBorder" Source="" Grid.Column="2" Grid.Row="1" Aspect="AspectFit" />
-                            <Button AutomationId="equippedNecklace" x:Name="necklace" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="Necklace" Grid.Column="3" Grid.Row="0" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
+                            <Button AutomationId="equippedNecklace" x:Name="necklace" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="" Grid.Column="3" Grid.Row="0" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
                             <Image x:Name="necklaceImage" Source="" Grid.Column="3" Grid.Row="0" Aspect="AspectFit" />
                             <Image x:Name="necklaceBorder" Source="" Grid.Column="3" Grid.Row="0" Aspect="AspectFit" />
-                            <Button AutomationId="equippedBelt" x:Name="belt" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="Belt" Grid.Column="3" Grid.Row="1" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
+                            <Button AutomationId="equippedBelt" x:Name="belt" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="" Grid.Column="3" Grid.Row="1" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
                             <Image x:Name="beltImage" Source="" Grid.Column="3" Grid.Row="1" Aspect="AspectFit" />
                             <Image x:Name="beltBorder" Source="" Grid.Column="3" Grid.Row="1" Aspect="AspectFit" />
-                            <Button AutomationId="equippedRing" x:Name="ring" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="Ring" Grid.Column="3" Grid.Row="2" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
+                            <Button AutomationId="equippedRing" x:Name="ring" BackgroundColor="Transparent" Clicked="equipped_Clicked" Text="" Grid.Column="3" Grid.Row="2" HorizontalOptions="Fill" VerticalOptions="Fill" FontSize="6"/>
                             <Image x:Name="ringImage" Source="" Grid.Column="3" Grid.Row="2" Aspect="AspectFit" />
                             <Image x:Name="ringBorder" Source="" Grid.Column="3" Grid.Row="2" Aspect="AspectFit" />
 
                         </Grid>
-                        <Button x:Name="eqLabel" Text="Ekwipunek" BackgroundColor="#408C8C8C" Clicked="ShowInventory" FontSize="10" HorizontalOptions="Start"/>
+                        <Button x:Name="eqLabel" Text="" BackgroundColor="#408C8C8C" Clicked="ShowInventory" FontSize="10" HorizontalOptions="Start"/>
                         <Grid x:Name="playerInventoryDisplay" IsVisible="True">
                             <Grid.RowDefinitions>
                                 <RowDefinition Height="100"/>
@@ -208,7 +208,7 @@
                                 <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
-                            <Button FontSize="6" FontAttributes="Bold" AutomationId="0" x:Name="eq00" Text="&#x0a;&#x0a;&#x0a;&#x0a;&#x0a;&#x0a;&#x0a;Hełmik bólu" Grid.Column="0" Grid.Row="0" Clicked="eq_Clicked" Background="Transparent"/>
+                            <Button FontSize="6" FontAttributes="Bold" AutomationId="0" x:Name="eq00" Text="" Grid.Column="0" Grid.Row="0" Clicked="eq_Clicked" Background="Transparent"/>
                             <Image x:Name="eq00Image" Source="" Grid.Column="0" Grid.Row="0" Aspect="AspectFit" />
                             <Image x:Name="eq00Border" Source="" Grid.Column="0" Grid.Row="0" Aspect="AspectFit" />
 
@@ -268,10 +268,10 @@
                                 <ColumnDefinition Width="0.35*"/>
                                 <ColumnDefinition Width="0.15*"/>
                             </Grid.ColumnDefinitions>
-                            <Button x:Name="recieveItemButton" Text="Recieve" Clicked="RecieveItemButton_Clicked" Grid.Column="1"/>
-                            <Label x:Name="recieveItemLabel" Text="1 item to recieve" Grid.Column="2" Grid.ColumnSpan="2" VerticalOptions="Center"/>
+                            <Button x:Name="recieveItemButton" Text="" Clicked="RecieveItemButton_Clicked" Grid.Column="1"/>
+                            <Label x:Name="recieveItemLabel" Text="" Grid.Column="2" Grid.ColumnSpan="2" VerticalOptions="Center"/>
                         </Grid>
-                        <Button IsVisible="FALSE" x:Name="test" Clicked="Test_Clicked" Text="Test"/>
+                        <Button IsVisible="FALSE" x:Name="test" Clicked="Test_Clicked" Text=""/>
 
                         <Grid>
                             <Grid.RowDefinitions>
@@ -285,12 +285,12 @@
                                 <ColumnDefinition Width="Auto"/>
                             </Grid.ColumnDefinitions>
 
-                            <Label x:Name="staminaLabel" Text="Wytrzymałość" Grid.Column="1" Grid.Row="0" HorizontalTextAlignment="Center"/>
+                            <Label x:Name="staminaLabel" Text="" Grid.Column="1" Grid.Row="0" HorizontalTextAlignment="Center"/>
                             <ProgressBar x:Name="stamBar" Grid.Column="1" Grid.Row="1" Progress="1" ProgressColor="DarkOrange" TranslationY="12"/>
-                            <Label x:Name="stamCounter" Text="10/10" Grid.Column="1" Grid.Row="1" HorizontalTextAlignment="Center"/>
+                            <Label x:Name="stamCounter" Text="" Grid.Column="1" Grid.Row="1" HorizontalTextAlignment="Center"/>
                         </Grid>
 
-                        <Label x:Name="timerLabel" Text="0" Grid.Column="0" VerticalOptions="Center" />
+                        <Label x:Name="timerLabel" Text="" Grid.Column="0" VerticalOptions="Center" />
                         <Button x:Name="optionsButton" Clicked="optionButton_Clicked"/>
                         <Button x:Name="goalsButton" Clicked="goalsButton_Clicked"/>
                         <!--<Button x:Name="manualSave" Clicked="manualSave_Clicked"/>-->
@@ -446,12 +446,12 @@
 
                             <!--<Label x:Name="expeditionText" Text="Wyprawy"  Grid.Column="1" Grid.Row="0" FontAttributes="Bold" VerticalOptions="Center"/>-->
 
-                            <Label x:Name="expeditionDurationText" Text="Czas trwania" Grid.Column="2" Grid.Row="0" FontAttributes="Bold" HorizontalTextAlignment="Center" VerticalOptions="Center" />
+                            <Label x:Name="expeditionDurationText" Text="" Grid.Column="2" Grid.Row="0" FontAttributes="Bold" HorizontalTextAlignment="Center" VerticalOptions="Center" />
                             <Button x:Name="quickenExpedition" Text="Speed up" Grid.Column="3" Grid.Row="0" FontAttributes="Bold" Clicked="quickenExpedition_Clicked" IsVisible="false"/>
                             <!-- Granary expedition -->
                             <Label IsVisible="False" x:Name="granaryInfo" Text="" Grid.Row="0" Grid.Column="1" VerticalTextAlignment="Center"/>
-                            <Label IsVisible="False" x:Name="granaryTime" Text="5 minut" Grid.Row="1" Grid.Column="2" VerticalTextAlignment="Center" HorizontalTextAlignment="Center"/>
-                            <Button IsVisible="False" x:Name="granaryButton" Text="Wyrusz" Grid.Row="1" Grid.Column="3" VerticalOptions="Center" HorizontalOptions="Center" Clicked="Granary_Clicked"/>
+                            <Label IsVisible="False" x:Name="granaryTime" Text="" Grid.Row="1" Grid.Column="2" VerticalTextAlignment="Center" HorizontalTextAlignment="Center"/>
+                            <Button IsVisible="False" x:Name="granaryButton" Text="" Grid.Row="1" Grid.Column="3" VerticalOptions="Center" HorizontalOptions="Center" Clicked="Granary_Clicked"/>
 
                             <!-- Forest expedition -->
                             <Label IsVisible="False" x:Name="forestInfo" Text="" Grid.Row="0" Grid.Column="1" VerticalTextAlignment="Center"/>
@@ -459,18 +459,18 @@
                             <Button IsVisible="False" x:Name="forestButton" Text="Wyrusz" Grid.Row="2" Grid.Column="3" VerticalOptions="Center" HorizontalOptions="Center" Clicked="Forest_Clicked"/>
 
                             <Label IsVisible="False" x:Name="mountainsInfo" Text="" Grid.Row="0" Grid.Column="1" VerticalTextAlignment="Center"/>
-                            <Label IsVisible="False" x:Name="mountainsTime" Text="5 minut" Grid.Row="2" Grid.Column="2" VerticalTextAlignment="Center" HorizontalTextAlignment="Center"/>
-                            <Button IsVisible="False" x:Name="mountainsButton" Text="Wyrusz" Grid.Row="2" Grid.Column="3" VerticalOptions="Center" HorizontalOptions="Center" Clicked="Mountains_Clicked"/>
+                            <Label IsVisible="False" x:Name="mountainsTime" Text="" Grid.Row="2" Grid.Column="2" VerticalTextAlignment="Center" HorizontalTextAlignment="Center"/>
+                            <Button IsVisible="False" x:Name="mountainsButton" Text="" Grid.Row="2" Grid.Column="3" VerticalOptions="Center" HorizontalOptions="Center" Clicked="Mountains_Clicked"/>
 
                             <!-- Bandit camp expedition-->
                             <Label IsVisible="False" x:Name="banditCampInfo" Text="" Grid.Row="0" Grid.Column="1" VerticalTextAlignment="Center"/>
-                            <Label IsVisible="False" x:Name="banditCampTime" Text="5 minut" Grid.Row="2" Grid.Column="2" VerticalTextAlignment="Center" HorizontalTextAlignment="Center"/>
-                            <Button IsVisible="False" x:Name="banditCampButton" Text="Wyrusz" Grid.Row="2" Grid.Column="3" VerticalOptions="Center" HorizontalOptions="Center" Clicked="BanditCamp_Clicked"/>
+                            <Label IsVisible="False" x:Name="banditCampTime" Text="" Grid.Row="2" Grid.Column="2" VerticalTextAlignment="Center" HorizontalTextAlignment="Center"/>
+                            <Button IsVisible="False" x:Name="banditCampButton" Text="" Grid.Row="2" Grid.Column="3" VerticalOptions="Center" HorizontalOptions="Center" Clicked="BanditCamp_Clicked"/>
 
                             <!-- Desert expedition-->
                             <Label IsVisible="False" x:Name="desertInfo" Text="" Grid.Row="0" Grid.Column="1" VerticalTextAlignment="Center"/>
-                            <Label IsVisible="False" x:Name="desertTime" Text="5 minut" Grid.Row="2" Grid.Column="2" VerticalTextAlignment="Center" HorizontalTextAlignment="Center"/>
-                            <Button IsVisible="False" x:Name="desertButton" Text="Wyrusz" Grid.Row="2" Grid.Column="3" VerticalOptions="Center" HorizontalOptions="Center" Clicked="Desert_Clicked"/>
+                            <Label IsVisible="False" x:Name="desertTime" Text="" Grid.Row="2" Grid.Column="2" VerticalTextAlignment="Center" HorizontalTextAlignment="Center"/>
+                            <Button IsVisible="False" x:Name="desertButton" Text="" Grid.Row="2" Grid.Column="3" VerticalOptions="Center" HorizontalOptions="Center" Clicked="Desert_Clicked"/>
 
 
                         </Grid>
@@ -503,7 +503,7 @@
                                 <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="0.1*"/>
                             </Grid.ColumnDefinitions>
-                            <Button FontSize="10" IsVisible="true" x:Name="dungeonText" Text="Wyprawy"  Grid.Column="1" Grid.Row="0" FontAttributes="Bold" Clicked="dungeonText_Clicked"/>
+                            <Button FontSize="10" IsVisible="true" x:Name="dungeonText" Text=""  Grid.Column="1" Grid.Row="0" FontAttributes="Bold" Clicked="dungeonText_Clicked"/>
                             <Label IsVisible="true" x:Name="dungeonDifficultyText" Text="Difficulty level :"  Grid.Column="2" Grid.Row="0" FontAttributes="Bold" VerticalOptions="Center"/>
 
                             <!-- Granary expedition -->
@@ -562,37 +562,37 @@
                             <Label x:Name="gold3" TextColor="Gold" Text="Gold : " Grid.Row="0" Grid.Column="2" Grid.ColumnSpan="2" HorizontalTextAlignment="Center" VerticalOptions="Center"/>
 
                             <Button AutomationId="0" x:Name="shopButton1" Clicked="ShopBuying_Clicked" Grid.Row="1" Grid.Column="0" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel1" Grid.Row="1" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt"  />
+                            <Label x:Name="shopLabel1" Grid.Row="1" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage1" Source="" Grid.Column="0" Grid.Row="1" Aspect="AspectFit" />
                             <Image x:Name="shopBorder1" Source="" Grid.Column="0" Grid.Row="1" Aspect="AspectFit" />
 
 
                             <Button AutomationId="1" x:Name="shopButton2" Clicked="ShopBuying_Clicked" Grid.Row="1" Grid.Column="2" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel2" Grid.Row="1" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt"  />
+                            <Label x:Name="shopLabel2" Grid.Row="1" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage2" Source="" Grid.Column="2" Grid.Row="1" Aspect="AspectFit" />
                             <Image x:Name="shopBorder2" Source="" Grid.Column="2" Grid.Row="1" Aspect="AspectFit" />
 
 
                             <Button AutomationId="2" x:Name="shopButton3" Clicked="ShopBuying_Clicked" Grid.Row="2" Grid.Column="0" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel3" Grid.Row="2" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt"  />
+                            <Label x:Name="shopLabel3" Grid.Row="2" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage3" Source="" Grid.Column="0" Grid.Row="2" Aspect="AspectFit" />
                             <Image x:Name="shopBorder3" Source="" Grid.Column="0" Grid.Row="2" Aspect="AspectFit" />
 
 
                             <Button AutomationId="3" x:Name="shopButton4" Clicked="ShopBuying_Clicked" Grid.Row="2" Grid.Column="2" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel4" Grid.Row="2" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt"  />
+                            <Label x:Name="shopLabel4" Grid.Row="2" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage4" Source="" Grid.Column="2" Grid.Row="2" Aspect="AspectFit" />
                             <Image x:Name="shopBorder4" Source="" Grid.Column="2" Grid.Row="2" Aspect="AspectFit" />
 
 
                             <Button AutomationId="4" x:Name="shopButton5" Clicked="ShopBuying_Clicked" Grid.Row="3" Grid.Column="0" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel5" Grid.Row="3" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt"  />
+                            <Label x:Name="shopLabel5" Grid.Row="3" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage5" Source="" Grid.Column="0" Grid.Row="3" Aspect="AspectFit" />
                             <Image x:Name="shopBorder5" Source="" Grid.Column="0" Grid.Row="3" Aspect="AspectFit" />
 
 
                             <Button AutomationId="5" x:Name="shopButton6" Clicked="ShopBuying_Clicked" Grid.Row="3" Grid.Column="2" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel6" Grid.Row="3" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt2&#x0a;Test"  />
+                            <Label x:Name="shopLabel6" Grid.Row="3" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage6" Source="" Grid.Column="2" Grid.Row="3" Aspect="AspectFit" />
                             <Image x:Name="shopBorder6" Source="" Grid.Column="2" Grid.Row="3" Aspect="AspectFit" />
 
@@ -601,37 +601,37 @@
 
 
                             <Button AutomationId="6" x:Name="shopButton7" Clicked="ShopBuying_Clicked" Grid.Row="4" Grid.Column="0" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel7" Grid.Row="4" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt"  />
+                            <Label x:Name="shopLabel7" Grid.Row="4" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage7" Source="" Grid.Column="0" Grid.Row="4" Aspect="AspectFit" />
                             <Image x:Name="shopBorder7" Source="" Grid.Column="0" Grid.Row="4" Aspect="AspectFit" />
 
 
                             <Button AutomationId="7" x:Name="shopButton8" Clicked="ShopBuying_Clicked" Grid.Row="4" Grid.Column="2" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel8" Grid.Row="4" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt"  />
+                            <Label x:Name="shopLabel8" Grid.Row="4" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage8" Source="" Grid.Column="2" Grid.Row="4" Aspect="AspectFit" />
                             <Image x:Name="shopBorder8" Source="" Grid.Column="2" Grid.Row="4" Aspect="AspectFit" />
 
 
                             <Button AutomationId="8" x:Name="shopButton9" Clicked="ShopBuying_Clicked" Grid.Row="5" Grid.Column="0" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel9" Grid.Row="5" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt"  />
+                            <Label x:Name="shopLabel9" Grid.Row="5" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage9" Source="" Grid.Column="0" Grid.Row="5" Aspect="AspectFit" />
                             <Image x:Name="shopBorder9" Source="" Grid.Column="0" Grid.Row="5" Aspect="AspectFit" />
 
 
                             <Button AutomationId="9" x:Name="shopButton10" Clicked="ShopBuying_Clicked" Grid.Row="5" Grid.Column="2" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel10" Grid.Row="5" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt"  />
+                            <Label x:Name="shopLabel10" Grid.Row="5" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage10" Source="" Grid.Column="2" Grid.Row="5" Aspect="AspectFit" />
                             <Image x:Name="shopBorder10" Source="" Grid.Column="2" Grid.Row="5" Aspect="AspectFit" />
 
 
                             <Button AutomationId="10" x:Name="shopButton11" Clicked="ShopBuying_Clicked" Grid.Row="6" Grid.Column="0" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel11" Grid.Row="6" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt"  />
+                            <Label x:Name="shopLabel11" Grid.Row="6" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage11" Source="" Grid.Column="0" Grid.Row="6" Aspect="AspectFit" />
                             <Image x:Name="shopBorder11" Source="" Grid.Column="0" Grid.Row="6" Aspect="AspectFit" />
 
 
                             <Button AutomationId="11" x:Name="shopButton12" Clicked="ShopBuying_Clicked" Grid.Row="6" Grid.Column="2" Background="Transparent" FontSize="6"/>
-                            <Label x:Name="shopLabel12" Grid.Row="6" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt2&#x0a;Test"  />
+                            <Label x:Name="shopLabel12" Grid.Row="6" Grid.Column="3" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="shopImage12" Source="" Grid.Column="2" Grid.Row="6" Aspect="AspectFit" />
                             <Image x:Name="shopBorder12" Source="" Grid.Column="2" Grid.Row="6" Aspect="AspectFit" />
 
@@ -666,18 +666,18 @@
                             <BoxView Grid.Row="3" Grid.Column="0" Color="Black" Grid.ColumnSpan="2"/>
 
                             <Button Clicked="EasyFight_Clicked" x:Name="arenaEasyFight" Text="Fight" Grid.Row="0" Grid.Column="1" VerticalOptions="Center"/>
-                            <Label x:Name="arenaEasyFightText" Text="Test your skills without risking injuries" Grid.Row="0" Grid.Column="0" VerticalOptions="Center"/>
+                            <Label x:Name="arenaEasyFightText" Text="" Grid.Row="0" Grid.Column="0" VerticalOptions="Center"/>
 
                             <Button Clicked="MediumFight_Clicked" x:Name="arenaMediumFight" Text="Fight" Grid.Row="1" Grid.Column="1" VerticalOptions="Center"/>
-                            <Label x:Name="arenaMediumFightText" Text="Test your skills without risking injuries" Grid.Row="1" Grid.Column="0" VerticalOptions="Center"/>
+                            <Label x:Name="arenaMediumFightText" Text="" Grid.Row="1" Grid.Column="0" VerticalOptions="Center"/>
 
                             <Button Clicked="HardFight_Clicked" x:Name="arenaHardFight" Text="Fight" Grid.Row="2" Grid.Column="1" VerticalOptions="Center"/>
-                            <Label x:Name="arenaHardFightText" Text="Test your skills without risking injuries" Grid.Row="2" Grid.Column="0" VerticalOptions="Center"/>
+                            <Label x:Name="arenaHardFightText" Text="" Grid.Row="2" Grid.Column="0" VerticalOptions="Center"/>
 
                             <Button Clicked="BossFight_Clicked" x:Name="arenaBossFight" Text="Fight" Grid.Row="3" Grid.Column="1" VerticalOptions="Center"/>
-                            <Label x:Name="arenaBossFightText" Text="Test your skills without risking injuries" Grid.Row="3" Grid.Column="0" VerticalOptions="Center"/>
+                            <Label x:Name="arenaBossFightText" Text="" Grid.Row="3" Grid.Column="0" VerticalOptions="Center"/>
                         </Grid>
-                        <Label x:Name="arenaNextDuelTimer" Text="Następny pojedynek za : 05:20:10" HorizontalOptions="Center"/>
+                        <Label x:Name="arenaNextDuelTimer" Text="" HorizontalOptions="Center"/>
                         <Button x:Name="arenaSpeedup" Text="Speedup" HorizontalOptions="Center" Clicked="ArenaSpeedup_Clicked"/>
                         <Label x:Name="arenaFameReward" Text="Spend x fame to recieve this item"/>
 
@@ -688,7 +688,7 @@
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
                             <Button x:Name="recieveArenaReward" Grid.Column="0" HeightRequest="100" Text="test" BackgroundColor="transparent" Clicked="recieveArenaReward_Clicked"/>
-                            <Label x:Name="arenaReward" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text="Nazwa itemka123456789012345678901246&#x0a;Level&#x0a;Typ rzedmiotu&#x0a;Armor/Dmg&#x0a;Bonusowe staty 1&#x0a;Bonusowe staty 2&#x0a;Koszt2&#x0a;Test"  />
+                            <Label x:Name="arenaReward" Grid.Column="1" VerticalOptions="Center" FontSize="10" Text=""  />
                             <Image x:Name="arenaImage" Source="" Grid.Column="0"  Aspect="AspectFit" />
                             <Image x:Name="arenaBorder" Source="" Grid.Column="0" Aspect="AspectFit" />
 

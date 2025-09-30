@@ -164,8 +164,8 @@ namespace GladiatorRPG
         //Zdarzenie wywołujące się gdy zmienia się player.CurrentHealth; !nie player.CurrentHealth;!
         private void Player_CurrentHealthChanged(object sender, EventArgs e)
         {
-            if (player.CurrentHealth < 0) { player.CurrentHealth = 0; }
-            else if (player.CurrentHealth > player.maxHealth) { player.CurrentHealth = player.maxHealth; }
+            if (player.CurrentHealth < 0) { player.currentHealth = 1; }
+            else if (player.CurrentHealth > player.maxHealth) { player.currentHealth = player.maxHealth; }
             lifeCounter.Text = player.CurrentHealth.ToString() + "/" + player.maxHealth.ToString();
             if (player.CurrentHealth > 0 && player.maxHealth > 0)
             {

@@ -9898,6 +9898,15 @@ namespace GladiatorRPG.ResourceFiles.ResourceFilesPre13 {
         }
         
         /// <summary>
+        /// Wyszukuje zlokalizowany ciąg podobny do ciągu Recieve.
+        /// </summary>
+        internal static string recieveText {
+            get {
+                return ResourceManager.GetString("recieveText", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         /// Wyszukuje zlokalizowany ciąg podobny do ciągu Amethyst ring.
         /// </summary>
         internal static string ringAmethystRing {
@@ -10169,6 +10178,7 @@ namespace GladiatorRPG.ResourceFiles.ResourceFilesPre13 {
         
         /// <summary>
         /// Wyszukuje zlokalizowany ciąg podobny do ciągu Decreases enemy&apos;s chance to multi-hit.
+        ///Every 4 points increases critical damage by 1%..
         /// </summary>
         internal static string statIntInfo {
             get {
@@ -10186,7 +10196,8 @@ namespace GladiatorRPG.ResourceFiles.ResourceFilesPre13 {
         }
         
         /// <summary>
-        /// Wyszukuje zlokalizowany ciąg podobny do ciągu Every 10 points increases damage min by 1, every 5 points increases critical damage by 1% and max damage by 1.
+        /// Wyszukuje zlokalizowany ciąg podobny do ciągu Every 5 points increases maximum damage by 1.
+        ///Every 10 points increases minimum damage by 1.
         ///Increases damage dealt to armor (strength/enemylevel*3).
         /// </summary>
         internal static string statStrInfo {
@@ -10317,7 +10328,7 @@ namespace GladiatorRPG.ResourceFiles.ResourceFilesPre13 {
         /// <summary>
         /// Wyszukuje zlokalizowany ciąg podobny do ciągu Critical hit chance
         ///
-        ///Critical hit chance is calculated from attacker dexterity and defendant endurance with his level. Critical hit is rolled after hitting an enemy so missed attack can&apos;t change to critical hit. If hit it deals more damage based on attacker strength/5 + base 50%..
+        ///Critical hit chance is calculated from attacker dexterity and defendant endurance with his level. Critical hit is rolled after hitting an enemy so missed attack can&apos;t change to critical hit. If hit it deals more damage based on attacker intelligence/4+ level + base 50%..
         /// </summary>
         internal static string tipCriticalHitChance {
             get {

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="22" android:versionName="1.22" package="com.ravgamesstudio.gladiator_rpg" android:installLocation="auto">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="26" android:versionName="1.25" package="com.ravgamesstudio.gladiator_rpg_test" android:installLocation="auto">
 	<uses-sdk android:minSdkVersion="28" android:targetSdkVersion="34" />
 	<application android:label="Gladiator RPG" android:theme="@style/MainTheme">
 		<meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-3940256099942544~1458002511" />

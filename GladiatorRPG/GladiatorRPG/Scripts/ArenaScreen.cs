@@ -216,7 +216,9 @@ namespace GladiatorRPG
                 Fight(player, enemy, arenaGoldReward, arenaExpReward, 0, 0, 0, 30, true);
                 //ProcessArenaFight(arenaGoldReward);
                 arenaClicked = false;
-                player.arenaCooldown = DateTime.Now.AddMinutes(30);
+                if (player.Fame < 50) player.arenaCooldown = DateTime.Now.AddMinutes(10);
+                else if (player.Fame < 100) player.arenaCooldown = DateTime.Now.AddMinutes(20);
+                else player.arenaCooldown = DateTime.Now.AddMinutes(30);
                 if (player.arenaNotification) SendNotification(localizedStrings["notificationArenaCooldownFinished"], localizedStrings["notificationArenaCooldownFinished1"], 3, player.arenaCooldown);
 
 

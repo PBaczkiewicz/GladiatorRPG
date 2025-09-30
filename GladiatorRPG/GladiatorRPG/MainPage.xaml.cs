@@ -213,7 +213,6 @@ namespace GladiatorRPG
             CheckTimers();
             CheckTutorial(2000);
 
-
         }
         async void CheckTutorial(int delay)
         {
@@ -440,7 +439,7 @@ namespace GladiatorRPG
             if (ticks > 0)
             {
                 duration = TimeSpan.Zero;
-                if(!player.inDungeon) EachTick(ticks);
+                if (!player.inDungeon) EachTick(ticks);
             }
             FightPage fightPage = new FightPage(localizedStrings, this, player, enemy, exp, gold, itemChance, items, itemRarity, rounds, isArena);
 
@@ -587,7 +586,7 @@ namespace GladiatorRPG
         //Jeszcze nie wiem jakie mają być konsekwencje śmierci
         void Die()
         {
-            player.CurrentHealth = 1;
+            player.currentHealth = 1;
         }
         //Zapis i odczyt
         #region Save&Load
@@ -794,7 +793,7 @@ namespace GladiatorRPG
             txt += "\n\n";
 
             if (player.level < 15 || player.dungeonBossProgress < 2) txt += todo; else { txt += done; counter++; }
-            if (player.level < 15) txt += localizedStrings["goalsUnknown"]; 
+            if (player.level < 15) txt += localizedStrings["goalsUnknown"];
             else txt += localizedStrings["goals15"];
             txt += "\n\n";
 

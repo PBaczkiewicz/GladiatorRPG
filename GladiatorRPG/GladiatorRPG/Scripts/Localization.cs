@@ -124,6 +124,7 @@ namespace GladiatorRPG
                 chaTrainButton.Text = localizedStrings["trainText"];
                 intTrainButton.Text = localizedStrings["trainText"];
                 goalsButton.Text = localizedStrings["goalsText"];
+                recieveItemButton.Text = localizedStrings["recieveText"];
                 //manualSave.Text = localizedStrings["manualSave"];
                 
             }

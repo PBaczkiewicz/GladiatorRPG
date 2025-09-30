@@ -1397,8 +1397,7 @@ namespace GladiatorRPG
             expedition.boss = new Event("granaryBoss");
             expedition.boss.option1 = new Option("granaryBoss1", 0);
             //AddEventFight(80, 120, 6, "enemyNameRatKing", "enemy_ratboss", 500, 10, expedition.boss.option1.successList, 0, 0, 0, 3);
-            AddSpecificFight(random.Next(80, 120), random.Next(50, 70), random.Next(30, 50), random.Next(40, 60), random.Next(60, 90), random.Next(80, 100), random.Next(30, 50)
-                , random.Next(30, 50), 9, "enemyNameRatKing", "enemy_ratboss", 500, 10, expedition.boss.option1.successList, 0, 0, 0);
+            AddSpecificFight(120, 70, 50, 60, 90, 100, 50,50, 9, "enemyNameRatKing", "enemy_ratboss", 500, 10, expedition.boss.option1.successList, 0, 0, 0);
             expedition.boss.eventCategory = EventCategory.Boss;
             #endregion
             GranaryMap();
@@ -1930,11 +1929,11 @@ namespace GladiatorRPG
             ev.option1 = new Option("banditCampBanditGroup1", 6);
             ev.option1.SetTest(StatTest.vitality);
             AddExpReward(5, 0.33f, ev.option1.successList);
-            AddEventFight(70, 100, 9, "enemyNameYoungBandit", "enemy_slave", 0, 1, ev.option1.failList, 30, 0.25f);
+            AddSpecificFight(70,60,60,60,50,250,150,40,9, "enemyNameYoungBandit", "enemy_slave", 0, 1, ev.option1.failList, 30, 0.25f);
 
 
             ev.option2 = new Option("banditCampBanditGroup2", 3);
-            AddEventFight(60, 90, 9, "enemyNameYoungBandit", "enemy_slave", 0, 1, ev.option2.successList, 30, 0.25f);
+            AddSpecificFight(70,60,60,60,50,250,150,40,9, "enemyNameYoungBandit", "enemy_slave", 0, 1, ev.option2.successList, 30, 0.25f);
 
 
             ev.eventCategory = EventCategory.RandomEvent;

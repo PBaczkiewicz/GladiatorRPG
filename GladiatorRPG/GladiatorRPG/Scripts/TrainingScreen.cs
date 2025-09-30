@@ -229,12 +229,7 @@ namespace GladiatorRPG
                 clicked = false;
             }
         }
-        void UpdateSubStats()
-        {
-            player.critDamage = 50 + (int)Math.Floor((float)player.strength / 5f);//strength
-            player.regenerationHP = 1 + player.endurance; //endurance
-            //player.trainingCostReduction = (((float)player.baseCharisma/((float)player.baseCharisma*2)));
-        }
+        
 
         #region Training buttons
         async void TrainStrength(object sender, EventArgs e)

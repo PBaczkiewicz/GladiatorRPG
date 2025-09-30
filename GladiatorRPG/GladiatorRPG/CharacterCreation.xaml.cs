@@ -22,7 +22,7 @@ namespace GladiatorRPG
         public CharacterCreation(Dictionary<string, string> _localizedStrings, Player _player, MainTabPage _mp)
         {
             InitializeComponent();
-            
+
             NavigationPage.SetHasNavigationBar(this, false);
             mp = _mp;
             player = _player;
@@ -108,59 +108,66 @@ namespace GladiatorRPG
         async void CreateNewCharacter()
         {
             //player = new Player(characterName.Text, 1, str, per, dex, agi, vit, end, cha, intel);
-            player.name = characterName.Text;
-            player.source = imageString;
-            player.level = 1;
-            player.baseStrength = str;
-            player.basePerception = per;
-            player.baseDexterity = dex;
-            player.baseAgility = agi;
-            player.baseVitality= vit;
-            player.baseEndurance = end;
-            player.baseCharisma = cha;
-            player.baseIntelligence = intel;
-            player.items.Clear();
-            player.itemsToRecieve.Clear();
-            player.head = null;
-            player.torso = null;
-            player.weapon = null;
-            player.shield = null;
-            player.gloves = null;
-            player.boots = null;
-            player.necklace = null;
-            player.belt=null;
-            player.ring = null;
-            player.Exp = 0;
-            player.CurrentHealth = player.maxHealth;
-            player.expNeededToLvl = 10;
-            player.exp = 0;
-            player.gold = 0;
-            player.fame = 0;
-            player.regenerationHP = 2;
-            player.regenerationStamina = 1;
-            player.staminaMultiplier = 2.75f;
-            player.maxStamina = 0;
-            player.currentStamina = 0;
-            player.expeditionName = "";
-            player.trainingCostReduction = 1;
-            player.lastRecordedTime = DateTime.Now;
-            player.expeditionEnd = DateTime.Now;
-            player.arenaCooldown = DateTime.Now;
-            player.dungeonCooldown = DateTime.Now;
-            player.expeditionNotification = true;
-            player.workNotification = true;
-            player.dungeonNotification = true;
-            player.arenaNotification = false;
-            player.shopNotification = false;
-            player.Gold += 100;
-            player.winStreak = 0;
-            player.dungeonBossProgress = 1;
+            mp.player.name = characterName.Text;
+            mp.player.source = imageString;
+            mp.player.level = 1;
+            mp.player.baseStrength = str;
+            mp.player.basePerception = per;
+            mp.player.baseDexterity = dex;
+            mp.player.baseAgility = agi;
+            mp.player.baseVitality = vit;
+            mp.player.baseEndurance = end;
+            mp.player.baseCharisma = cha;
+            mp.player.baseIntelligence = intel;
+            mp.player.items.Clear();
+            mp.player.itemsToRecieve.Clear();
+            mp.player.head = null;
+            mp.player.torso = null;
+            mp.player.weapon = null;
+            mp.player.shield = null;
+            mp.player.gloves = null;
+            mp.player.boots = null;
+            mp.player.necklace = null;
+            mp.player.belt = null;
+            mp.player.ring = null;
+            mp.player.Exp = 0;
+            mp.player.CurrentHealth = player.maxHealth;
+            mp.player.expNeededToLvl = 10;
+            mp.player.exp = 0;
+            mp.player.gold = 0;
+            mp.player.fame = 0;
+            mp.player.regenerationHP = 2;
+            mp.player.regenerationStamina = 1;
+            mp.player.staminaMultiplier = 2.75f;
+            mp.player.maxStamina = 0;
+            mp.player.currentStamina = 0;
+            mp.player.expeditionName = "";
+            mp.player.trainingCostReduction = 1;
+            mp.player.lastRecordedTime = DateTime.Now;
+            mp.player.expeditionEnd = DateTime.Now;
+            mp.player.arenaCooldown = DateTime.Now;
+            mp.player.dungeonCooldown = DateTime.Now;
+            mp.player.expeditionNotification = true;
+            mp.player.workNotification = true;
+            mp.player.dungeonNotification = true;
+            mp.player.arenaNotification = false;
+            mp.player.shopNotification = false;
+            mp.player.Gold += 100;
+            mp.player.winStreak = 0;
+            mp.player.dungeonBossProgress = 1;
             mp.EverythingStats();
-            player.CurrentHealth=player.maxHealth;
-            player.CurrentStamina = player.maxStamina;
-            player.tutorial = 1;
+            mp.player.CurrentHealth = player.maxHealth;
+            mp.player.CurrentStamina = player.maxStamina;
+            mp.player.tutorial = 1;
+            mp.player.level = 1;
+            mp.OnAppResume();
+            mp.MainModules();
+            mp.LoadExpeditions();
+            mp.UpdateTrainingCosts();
+            mp.CheckTimers();
+
             await Navigation.PopAsync();
-            
+
 
         }
         void NextImage_Clicked(object sender, EventArgs e)
